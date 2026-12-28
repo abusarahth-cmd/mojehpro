@@ -1,17 +1,6 @@
 {
   "program": "mojehpro",
-  "updatedAt": "2026-12-28T10:51:30.191Z",
+  "updatedAt": "2026-12-28T10:52:01.995Z",
   "activated": [],
-  "devices": {
-    "SCH-0DF4-5A77": {
-      "status": "extend",
-      "days": 5,
-      "extendId": "ext_1798455090553",
-      "extendedBefore": true,
-      "extendedAt": "2026-12-28T10:51:30.191Z",
-      "extendMode": "online",
-      "note": "جهازي البيت",
-      "updatedAt": "2026-12-28T10:51:30.191Z"
-    }
-  }
+  "devices": {}
 }
