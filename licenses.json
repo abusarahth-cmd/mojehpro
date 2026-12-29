@@ -1,18 +1,16 @@
 {
   "program": "mojehpro",
-  "updatedAt": "2026-12-29T05:58:24.793Z",
-  "activated": [],
+  "updatedAt": "2026-12-29T05:59:44.569Z",
+  "activated": [
+    "SCH-78C3-C502"
+  ],
   "devices": {
     "SCH-78C3-C502": {
-      "status": "extend",
-      "days": 5,
-      "extendId": "ext_1798523905694",
-      "extendedBefore": true,
-      "extendedAt": "2026-12-29T05:58:24.793Z",
-      "extendMode": "online",
+      "status": "active",
       "note": "الثانوية الثالثة الخرج",
       "phone": "0554255050",
-      "updatedAt": "2026-12-29T05:58:24.793Z"
+      "activatedAt": "2026-12-29T05:59:44.569Z",
+      "updatedAt": "2026-12-29T05:59:44.569Z"
     }
   }
 }
